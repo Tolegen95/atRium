@@ -34,6 +34,8 @@ def seed_on_startup():
         if not has_data:
             from app.seed import seed_database
 
+import utils.transport
+import utils.session
             seed_database(db)
     finally:
         db.close()
